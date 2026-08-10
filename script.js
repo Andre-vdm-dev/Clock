@@ -12,7 +12,7 @@ function pad(num) {
  
 function updateClock() {
   const now = new Date();
-  let hours = now.getHours();
+  let hours = now.getHours ();
   const minutes = pad(now.getMinutes());
   const seconds = pad(now.getSeconds());
   let ampmText = '';
